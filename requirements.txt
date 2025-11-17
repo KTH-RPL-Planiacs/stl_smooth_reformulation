@@ -1,0 +1,16 @@
+matplotlib
+numpy
+treelib
+gurobipy
+drake
+scipy
+ipykernel
+scienceplots
+
+pre-commit
+black
+flake8
+mypy
+isort
+
+-e ./stlpy
